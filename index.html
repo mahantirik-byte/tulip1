@@ -2,18 +2,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sunanda 🌷</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Sunanda 💜</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>Sunanda</h1>
-        <div class="flowers">🌷 💜</div>
-        <p>A little surprise for you ❤️</p>
+  <!-- FIRST SCREEN -->
+  <section id="home" class="screen home-screen">
+    <div class="home-content">
+      <h1>Sunanda</h1>
+
+      <div class="choices">
+        <button class="choice" id="openTulip" aria-label="Open tulip surprise">🌷</button>
+        <button class="choice" id="openHeart" aria-label="Open heart surprise">💜</button>
+      </div>
+
+      <p>A little surprise for you ❤️</p>
+      <small>Tap the flower or heart ✨</small>
     </div>
-<script src="script.js"></script>
+  </section>
+
+  <!-- SECOND SCREEN -->
+  <section id="night" class="screen night-screen hidden">
+    <div id="stars"></div>
+    <div id="shooting-stars"></div>
+
+    <button id="backButton" class="back-button">← Back</button>
+
+    <div class="night-content">
+      <p class="night-message">For you, Sunanda 💜</p>
+
+      <div class="tulip">
+        <div class="flower">
+          <span class="petal petal-left"></span>
+          <span class="petal petal-center"></span>
+          <span class="petal petal-right"></span>
+        </div>
+
+        <div class="stem"></div>
+        <div class="leaf leaf-left"></div>
+        <div class="leaf leaf-right"></div>
+      </div>
+
+      <p class="bottom-message">You make my world beautiful ✨</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
 </body>
 </html>
