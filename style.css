@@ -1,0 +1,42 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #fff0f8,
+        #eadcff,
+        #fce4f3
+    );
+    font-family: Georgia, serif;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 25px;
+}
+
+h1 {
+    font-size: 55px;
+    color: #b57edc;
+    text-shadow: 0 3px 12px #d8b4ef;
+}
+
+.flowers {
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+p {
+    margin-top: 25px;
+    color: #9875ad;
+    font-size: 18px;
+}
