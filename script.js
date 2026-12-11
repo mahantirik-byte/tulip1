@@ -1,41 +1,38 @@
 
-document.addEventListener("DOMContentLoaded", () => {
-  const flowers = document.querySelectorAll(".flower");
-  const hearts = document.querySelectorAll(".heart");
+const flowers = document.querySelector(".flowers");
 
-  flowers.forEach((flower) => {
-    flower.addEventListener("click", () => {
-      flower.classList.toggle("bloom");
-    });
+// Create floating hearts
+function createHeart() {
+  const heart = document.createElement("div");
+
+  heart.innerHTML = "💜";
+  heart.className = "floating-heart";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 20) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+// Hearts keep floating
+setInterval(createHeart, 700);
+
+// Tulip and heart click effect
+if (flowers) {
+  flowers.addEventListener("click", () => {
+    createHeart();
+
+    flowers.style.transform = "scale(1.3)";
+
+    setTimeout(() => {
+      flowers.style.transform = "scale(1)";
+    }, 300);
   });
+}
 
-  hearts.forEach((heart) => {
-    heart.addEventListener("click", () => {
-      heart.classList.toggle("active");
-    });
-  });
-
-  // Floating hearts animation
-  function createHeart() {
-    const heart = document.createElement("div");
-    heart.innerHTML = "❤️";
-    heart.style.position = "fixed";
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.bottom = "-30px";
-    heart.style.fontSize = "20px";
-    heart.style.pointerEvents = "none";
-    heart.style.zIndex = "9999";
-    heart.style.transition = "transform 5s linear, opacity 5s";
-
-    document.body.appendChild(heart);
-
-    requestAnimationFrame(() => {
-      heart.style.transform = "translateY(-100vh)";
-      heart.style.opacity = "0";
-    });
-
-    setTimeout(() => heart.remove(), 5000);
-  }
-
-  setInterval(createHeart, 1200);
-});
+// Welcome message
+console.log("A little surprise for Sunanda 💜");
